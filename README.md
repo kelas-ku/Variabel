@@ -1,292 +1,223 @@
-::: {align="center"}
-# 💻 ALGORITMA PEMROGRAMAN
 
+# 💻 ALGORITMA PEMROGRAMAN
 ## Memahami Konsep Variabel
 
-**Satu konsep · Tiga bahasa pemrograman · Satu dasar logika**
+<p align="center">
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">`{=html}
-`<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">`{=html}
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">`{=html}
-```{=html}
+**Satu Konsep • Tiga Bahasa Pemrograman • Satu Dasar Logika**
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Status](https://img.shields.io/badge/Status-Learning%20Material-2ea44f?style=flat-square)
+![Level](https://img.shields.io/badge/Level-Beginner-blue?style=flat-square)
+![Language](https://img.shields.io/badge/Language-Indonesia-orange?style=flat-square)
+
 </p>
-```
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Status-Learning%20Material-2ea44f?style=flat-square" alt="Status">`{=html}
-`<img src="https://img.shields.io/badge/Level-Beginner-blue?style=flat-square" alt="Level">`{=html}
-`<img src="https://img.shields.io/badge/Language-Indonesia-orange?style=flat-square" alt="Language">`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-Repository pembelajaran dasar pemrograman yang membahas variabel melalui
-contoh kode C++, JavaScript, dan Python.
-```{=html}
-</p>
-```
-:::
 
-------------------------------------------------------------------------
+---
 
-## 📌 Daftar Isi
+## 📚 DAFTAR ISI
 
--   [Tentang Proyek](#-tentang-proyek)
--   [Tujuan Pembelajaran](#-tujuan-pembelajaran)
--   [Apa Itu Variabel?](#-apa-itu-variabel)
--   [Deklarasi, Assignment, dan
-    Inisialisasi](#-deklarasi-assignment-dan-inisialisasi)
--   [Aturan Penamaan Variabel](#-aturan-penamaan-variabel)
--   [Bentuk Variabel yang Dipelajari](#-bentuk-variabel-yang-dipelajari)
--   [Perbandingan Tiga Bahasa](#-perbandingan-tiga-bahasa)
--   [Menjalankan Program](#-menjalankan-program)
--   [Contoh Output](#-contoh-output)
--   [Kesalahan Umum](#-kesalahan-umum)
--   [Latihan Mandiri](#-latihan-mandiri)
--   [Roadmap Pembelajaran](#-roadmap-pembelajaran)
--   [Struktur Repository](#-struktur-repository)
--   [Kontribusi](#-kontribusi)
--   [Lisensi](#-lisensi)
+- [Tentang Proyek](#-tentang-proyek)
+- [Tujuan Pembelajaran](#-tujuan-pembelajaran)
+- [Pengertian Variabel](#-pengertian-variabel)
+- [Konsep Dasar Variabel](#-konsep-dasar-variabel)
+- [Aturan Penamaan Variabel](#-aturan-penamaan-variabel)
+- [Jenis Penamaan Variabel](#-jenis-penamaan-variabel)
+- [Implementasi Pemrograman](#-implementasi-pemrograman)
+  - [C++](#1-c)
+  - [JavaScript](#2-javascript)
+  - [Python](#3-python)
+- [Perbandingan Bahasa](#-perbandingan-bahasa)
+- [Cara Menjalankan Program](#-cara-menjalankan-program)
+- [Contoh Output](#-contoh-output)
+- [Latihan Mandiri](#-latihan-mandiri)
+- [Roadmap Pembelajaran](#-roadmap-pembelajaran)
+- [Struktur Repository](#-struktur-repository)
+- [Kontribusi](#-kontribusi)
 
-------------------------------------------------------------------------
+---
 
-## 📖 Tentang Proyek
+## 📖 TENTANG PROYEK
 
-Repository **Variabel** merupakan materi pembelajaran Algoritma
-Pemrograman yang berfokus pada salah satu konsep paling mendasar dalam
-pemrograman, yaitu **variabel**.
+Repository ini merupakan materi pembelajaran **Algoritma Pemrograman** yang membahas salah satu konsep fundamental dalam dunia pemrograman, yaitu **Variabel**.
 
-Materi disajikan menggunakan tiga bahasa pemrograman:
+Pembelajaran disajikan menggunakan tiga bahasa pemrograman populer:
 
--   **C++** --- mengenal variabel dengan deklarasi tipe data secara
-    eksplisit.
--   **JavaScript** --- mengenal variabel menggunakan `let` dan `const`.
--   **Python** --- mengenal variabel dengan penulisan yang ringkas dan
-    dinamis.
+| Bahasa | Fokus Pembelajaran |
+|---|---|
+| C++ | Deklarasi variabel dan tipe data |
+| JavaScript | Penggunaan `let` dan `const` |
+| Python | Pembuatan dan penggunaan variabel |
 
-Ketiga bahasa tersebut memiliki cara penulisan yang berbeda, tetapi
-konsep dasarnya tetap sama: menyimpan, mengakses, dan mengolah nilai.
+Materi disusun secara bertahap agar mudah dipahami oleh pemula maupun pelajar yang sedang mempelajari dasar-dasar pemrograman.
 
-### 🎯 Tujuan Pembelajaran
+## 🎯 TUJUAN PEMBELAJARAN
 
-Setelah mempelajari repository ini, pembaca diharapkan mampu:
+Setelah mempelajari materi ini, diharapkan pembaca mampu:
 
-1.  Memahami pengertian dan fungsi variabel.
-2.  Membedakan deklarasi, assignment, dan inisialisasi.
-3.  Memahami aturan penamaan variabel.
-4.  Mengenali penggunaan huruf besar, angka, dan underscore (`_`).
-5.  Membandingkan penulisan variabel pada C++, JavaScript, dan Python.
-6.  Menjalankan contoh program sederhana secara mandiri.
+1. Memahami pengertian dan fungsi variabel.
+2. Mengetahui cara membuat dan menggunakan variabel.
+3. Memahami deklarasi, assignment, dan inisialisasi.
+4. Mengenali aturan penamaan variabel.
+5. Memahami konsep case-sensitive.
+6. Membandingkan penggunaan variabel pada tiga bahasa pemrograman.
+7. Menjalankan program sederhana secara mandiri.
 
-### 👥 Untuk Siapa Materi Ini?
+---
 
-  Sasaran              Manfaat
-  -------------------- ----------------------------------------
-  Pelajar pemula       Memahami dasar variabel dari awal
-  Mahasiswa            Referensi materi Algoritma Pemrograman
-  Pembelajar mandiri   Membandingkan tiga bahasa pemrograman
-  Pengajar             Bahan pendukung pembelajaran dasar
+## 🧠 PENGERTIAN VARIABEL
 
-------------------------------------------------------------------------
+**Variabel adalah nama yang digunakan untuk merujuk pada suatu nilai yang disimpan dan digunakan oleh program.**
 
-## 🧠 Apa Itu Variabel?
+Variabel dapat menyimpan berbagai jenis data, seperti:
 
-**Variabel adalah nama yang digunakan untuk merujuk pada suatu nilai
-yang disimpan dan digunakan oleh program.** Nilai tersebut dapat dibaca
-dan, jika variabelnya memang dapat diubah, diperbarui selama program
-berjalan.
+- Angka.
+- Teks.
+- Bilangan desimal.
+- Nilai logika (Boolean).
 
-Bayangkan sebuah kotak penyimpanan:
+### Contoh Sederhana
 
-1.  Kotak diberi label `nilai`.
-2.  Kotak menyimpan angka `12`.
-3.  Program dapat menggunakan nilai tersebut melalui nama `nilai`.
-4.  Nilainya dapat diperbarui, misalnya menjadi `20`.
+```python
+nama = "Budi"
+umur = 18
+nilai = 90
 
-Contoh sederhana:
-
-``` python
-nilai = 12
-print(nilai)
-
-nilai = 20
+print(nama)
+print(umur)
 print(nilai)
 ```
 
 Output:
 
-``` text
-12
-20
+```text
+Budi
+18
+90
 ```
 
 ### Mengapa Variabel Penting?
 
-Variabel membantu program untuk:
+Variabel memiliki beberapa fungsi utama:
 
--   Menyimpan data yang dimasukkan pengguna.
--   Melakukan perhitungan.
--   Menyimpan hasil sementara.
--   Mengelola informasi.
--   Menentukan tindakan berdasarkan suatu nilai.
+- Menyimpan informasi.
+- Mengelola data.
+- Melakukan perhitungan.
+- Menyimpan hasil proses.
+- Mengolah input pengguna.
 
-Contohnya, aplikasi kalkulator menyimpan angka yang dihitung, aplikasi
-kasir menyimpan harga barang, dan permainan menyimpan skor pemain.
+---
 
-------------------------------------------------------------------------
-
-## 🧩 Deklarasi, Assignment, dan Inisialisasi
-
-Ketiga istilah ini saling berkaitan, tetapi memiliki arti berbeda.
+## 🧩 KONSEP DASAR VARIABEL
 
 ### 1. Deklarasi
 
-Deklarasi adalah proses memperkenalkan variabel beserta tipe datanya
-pada bahasa yang memerlukan deklarasi eksplisit.
+Deklarasi merupakan proses memperkenalkan variabel.
 
-``` cpp
+Contoh C++:
+
+```cpp
 int nilai;
 ```
 
-Pada JavaScript, deklarasi dapat dilakukan dengan `let` atau `const`:
+Contoh JavaScript:
 
-``` javascript
+```javascript
 let nilai;
 ```
 
-Python tidak menggunakan deklarasi variabel terpisah seperti C++. Nama
-variabel mulai terikat ketika diberi nilai.
-
 ### 2. Assignment
 
-Assignment adalah proses memberikan atau memperbarui nilai variabel.
+Assignment merupakan proses memberikan atau mengubah nilai variabel.
 
-``` python
-nilai = 12
+```python
+nilai = 90
 ```
 
 ### 3. Inisialisasi
 
-Inisialisasi adalah pemberian nilai awal ketika variabel dibuat atau
-dideklarasikan.
+Inisialisasi merupakan pemberian nilai awal ketika variabel dibuat.
 
-``` cpp
-int nilai = 12;
+C++:
+
+```cpp
+int nilai = 90;
 ```
 
-``` javascript
-let nilai = 12;
+JavaScript:
+
+```javascript
+let nilai = 90;
 ```
 
-``` python
-nilai = 12
+Python:
+
+```python
+nilai = 90
 ```
 
-> **Ringkasnya:** deklarasi memperkenalkan variabel, assignment
-> memberikan nilai, sedangkan inisialisasi memberikan nilai awal pada
-> saat variabel dibuat.
+> **Kesimpulan:** Deklarasi memperkenalkan variabel, assignment memberikan nilai, sedangkan inisialisasi memberikan nilai awal.
 
-------------------------------------------------------------------------
+---
 
-## 📏 Aturan Penamaan Variabel
+## 📏 ATURAN PENAMAAN VARIABEL
 
-Nama variabel harus mengikuti aturan bahasa pemrograman yang digunakan.
-Untuk contoh pada repository ini, perhatikan aturan umum berikut.
+Dalam pemrograman, nama variabel harus mengikuti aturan tertentu.
 
-### 1. Tidak Diawali Angka
+| ❌ Tidak Valid | ✅ Valid |
+|---|---|
+| `1nilai` | `nilai1` |
+| `nama lengkap` | `nama_lengkap` |
+| `nilai-total` | `nilai_total` |
+| `data@1` | `data_1` |
 
-  ❌ Tidak valid   ✅ Valid
-  ---------------- -------------
-  `1variabel`      `variabel1`
-  `2nilai`         `nilai2`
+### Case-Sensitive
 
-### 2. Tidak Mengandung Spasi
+C++, JavaScript, dan Python membedakan huruf besar dan kecil.
 
-  ❌ Tidak valid    ✅ Valid
-  ----------------- -----------------
-  `variabel satu`   `variabel_satu`
-  `nilai total`     `nilai_total`
-
-### 3. Hindari Simbol yang Tidak Diizinkan
-
-  ❌ Tidak valid    ✅ Valid
-  ----------------- -----------------
-  `variabel-satu`   `variabel_satu`
-  `nilai@total`     `nilai_total`
-  `data#1`          `data_1`
-
-Underscore (`_`) dapat digunakan untuk memisahkan kata. Aturan detail
-dapat berbeda antarbahasa, tetapi contoh di atas aman digunakan pada
-ketiga bahasa yang dibahas.
-
-### 4. Bersifat Case-Sensitive
-
-Huruf besar dan huruf kecil dianggap berbeda.
-
-``` python
-variabel = 12
-Variabel = 13
-vAriabel = 14
+```python
+variabel = 10
+Variabel = 20
+vAriabel = 30
 ```
 
-Ketiganya merupakan nama variabel yang berbeda.
+Ketiga nama tersebut dianggap sebagai variabel yang berbeda.
 
-------------------------------------------------------------------------
+---
 
-## 🗂️ Bentuk Variabel yang Dipelajari
+## 🗂️ JENIS PENAMAAN VARIABEL
 
-Berikut tujuh variasi nama variabel yang digunakan sebagai latihan:
+Berikut tujuh variasi nama variabel yang dipelajari:
 
-    No. Nama              Konsep
-  ----- ----------------- ---------------------------------------------
-      1 `variabel`        Penulisan dasar
-      2 `vAriabel`        Huruf besar di tengah
-      3 `variabel1`       Angka di akhir
-      4 `variabel_satu`   Menggunakan underscore
-      5 `vAriabel1`       Huruf besar dan angka
-      6 `variabel_1`      Underscore dan angka
-      7 `vAriabel_ke_7`   Gabungan huruf besar, underscore, dan angka
+| No. | Nama Variabel | Keterangan |
+|---|---|---|
+| 01 | `variabel` | Penulisan dasar |
+| 02 | `vAriabel` | Huruf besar di tengah |
+| 03 | `variabel1` | Angka di akhir |
+| 04 | `variabel_satu` | Menggunakan underscore |
+| 05 | `vAriabel1` | Huruf besar dan angka |
+| 06 | `variabel_1` | Underscore dan angka |
+| 07 | `vAriabel_ke_7` | Kombinasi huruf besar, angka, dan underscore |
 
-Nama variabel di atas digunakan untuk memperlihatkan variasi penamaan,
-bukan sebagai rekomendasi gaya penamaan untuk semua proyek.
+---
 
-------------------------------------------------------------------------
+## 💻 IMPLEMENTASI PEMROGRAMAN
 
-## ⚖️ Perbandingan Tiga Bahasa
+### 1. C++
 
-  ---------------------------------------------------------------------------
-  Aspek             C++                 JavaScript          Python
-  ----------------- ------------------- ------------------- -----------------
-  Deklarasi         Tipe data, mis.     `let`, `const`,     Tidak perlu
-                    `int`               `var`               deklarasi
-                                                            terpisah
+**File: `Variabel.cpp`**
 
-  Tipe data         Ditulis pada        Dinamis             Dinamis
-                    deklarasi                               
+C++ merupakan bahasa pemrograman yang menggunakan deklarasi tipe data secara eksplisit.
 
-  Titik koma        Umumnya wajib untuk Umumnya opsional    Tidak digunakan
-                    pernyataan                              
-
-  Output            `cout`              `console.log()`     `print()`
-
-  Contoh            `int nilai = 12;`   `let nilai = 12;`   `nilai = 12`
-  ---------------------------------------------------------------------------
-
-### 1. C++ --- `Variabel.cpp`
-
-C++ menggunakan tipe data ketika variabel dideklarasikan.
-
-``` cpp
+```cpp
 #include <iostream>
 using namespace std;
 
 int main() {
+
     int variabel = 12;
     int vAriabel = 13;
     int variabel1 = 14;
@@ -295,31 +226,32 @@ int main() {
     int variabel_1 = 17;
     int vAriabel_ke_7 = 18;
 
-    cout << "Nilai variabel: " << variabel << '\n';
-    cout << "Nilai vAriabel: " << vAriabel << '\n';
-    cout << "Nilai variabel1: " << variabel1 << '\n';
-    cout << "Nilai variabel_satu: " << variabel_satu << '\n';
-    cout << "Nilai vAriabel1: " << vAriabel1 << '\n';
-    cout << "Nilai variabel_1: " << variabel_1 << '\n';
-    cout << "Nilai vAriabel_ke_7: " << vAriabel_ke_7 << '\n';
+    cout << "Nilai variabel: " << variabel << endl;
+    cout << "Nilai vAriabel: " << vAriabel << endl;
+    cout << "Nilai variabel1: " << variabel1 << endl;
+    cout << "Nilai variabel_satu: " << variabel_satu << endl;
+    cout << "Nilai vAriabel1: " << vAriabel1 << endl;
+    cout << "Nilai variabel_1: " << variabel_1 << endl;
+    cout << "Nilai vAriabel_ke_7: " << vAriabel_ke_7 << endl;
 
     return 0;
 }
 ```
 
-**Ciri penting C++:**
+**Karakteristik C++:**
 
--   Tipe data ditulis saat deklarasi.
--   Program pada contoh menggunakan fungsi `main()`.
--   Pernyataan diakhiri titik koma (`;`).
--   Output ditampilkan menggunakan `cout`.
+- Menggunakan tipe data seperti `int`, `float`, dan `string`.
+- Memiliki fungsi utama `main()`.
+- Menggunakan `cout` untuk menampilkan output.
+- Pernyataan umumnya diakhiri titik koma.
 
-### 2. JavaScript --- `Variabel.js`
+### 2. JavaScript
 
-JavaScript menggunakan `let` untuk variabel yang dapat diberi nilai baru
-dan `const` untuk binding yang tidak dapat ditugaskan ulang.
+**File: `Variabel.js`**
 
-``` javascript
+JavaScript menggunakan `let`, `const`, dan `var` untuk deklarasi variabel.
+
+```javascript
 let variabel = 12;
 let vAriabel = 13;
 let variabel1 = 14;
@@ -337,18 +269,20 @@ console.log("Nilai variabel_1:", variabel_1);
 console.log("Nilai vAriabel_ke_7:", vAriabel_ke_7);
 ```
 
-**Ciri penting JavaScript:**
+**Karakteristik JavaScript:**
 
--   Tidak perlu menuliskan tipe data saat deklarasi.
--   `let` digunakan untuk binding yang dapat ditugaskan ulang.
--   `const` digunakan untuk binding yang tidak dapat ditugaskan ulang.
--   Output ditampilkan menggunakan `console.log()`.
+- Menggunakan `let` untuk variabel yang dapat diubah.
+- Menggunakan `const` untuk binding yang tidak dapat ditugaskan ulang.
+- Tidak perlu mendeklarasikan tipe data secara eksplisit.
+- Menggunakan `console.log()` untuk output.
 
-### 3. Python --- `Variabel.py`
+### 3. Python
 
-Python membuat variabel ketika sebuah nama diberi nilai.
+**File: `Variabel.py`**
 
-``` python
+Python memiliki sintaks yang sederhana dan tidak memerlukan deklarasi tipe data secara eksplisit.
+
+```python
 variabel = 12
 vAriabel = 13
 variabel1 = 14
@@ -366,73 +300,75 @@ print("Nilai variabel_1:", variabel_1)
 print("Nilai vAriabel_ke_7:", vAriabel_ke_7)
 ```
 
-**Ciri penting Python:**
+**Karakteristik Python:**
 
--   Tidak perlu deklarasi tipe data secara eksplisit.
--   Tidak memerlukan titik koma di akhir pernyataan.
--   Output ditampilkan menggunakan `print()`.
--   Indentasi digunakan untuk mengatur blok kode.
+- Tidak memerlukan deklarasi tipe data secara eksplisit.
+- Tidak memerlukan titik koma.
+- Menggunakan `print()` untuk output.
+- Menggunakan indentasi untuk mengatur blok program.
 
-------------------------------------------------------------------------
+---
 
-## ▶️ Menjalankan Program
+## ⚖️ PERBANDINGAN BAHASA
 
-Pastikan perangkat telah memiliki compiler atau runtime yang sesuai.
+| Aspek | C++ | JavaScript | Python |
+|---|---|---|---|
+| Deklarasi | `int`, `float` | `let`, `const` | Assignment |
+| Tipe Data | Statis | Dinamis | Dinamis |
+| Output | `cout` | `console.log()` | `print()` |
+| Titik Koma | Umumnya wajib | Opsional | Tidak digunakan |
+| Sintaks | Lebih eksplisit | Fleksibel | Ringkas |
+
+---
+
+## ▶️ CARA MENJALANKAN PROGRAM
 
 ### Persiapan
 
-  Bahasa       Kebutuhan
-  ------------ ------------------------------
-  C++          Compiler C++, misalnya `g++`
-  JavaScript   Node.js atau browser
-  Python       Python 3
+| Bahasa | Software |
+|---|---|
+| C++ | Compiler GCC / G++ |
+| JavaScript | Node.js |
+| Python | Python 3 |
 
 ### Menjalankan C++
 
-Buka terminal pada folder repository, kemudian jalankan:
-
-``` bash
+```bash
 g++ Variabel.cpp -o Variabel
 ./Variabel
 ```
 
-Pada Windows, jalankan hasil kompilasi dengan:
+Windows:
 
-``` powershell
+```powershell
 .\Variabel.exe
 ```
 
 ### Menjalankan JavaScript
 
-Dengan Node.js:
-
-``` bash
+```bash
 node Variabel.js
 ```
 
-Alternatifnya, buka browser, tekan `F12`, pilih tab **Console**, lalu
-jalankan kode JavaScript.
-
 ### Menjalankan Python
 
-``` bash
+```bash
 python Variabel.py
 ```
 
-Jika perintah `python` tidak dikenali, coba:
+Alternatif:
 
-``` bash
+```bash
 python3 Variabel.py
 ```
 
-------------------------------------------------------------------------
+---
 
-## 🖥️ Contoh Output
+## 🖥️ CONTOH OUTPUT
 
-Jika ketiga program dijalankan dengan kode contoh di atas, hasilnya akan
-menampilkan nilai berikut:
+Ketiga program menghasilkan nilai yang sama:
 
-``` text
+```text
 Nilai variabel: 12
 Nilai vAriabel: 13
 Nilai variabel1: 14
@@ -442,134 +378,100 @@ Nilai variabel_1: 17
 Nilai vAriabel_ke_7: 18
 ```
 
-Format teks pada output C++, JavaScript, dan Python dapat sedikit
-berbeda, tetapi nilai yang ditampilkan seharusnya sama.
+---
 
-------------------------------------------------------------------------
+## ✍️ LATIHAN MANDIRI
 
-## 🚧 Kesalahan Umum
+Uji pemahaman dengan mengerjakan latihan berikut.
 
-  -----------------------------------------------------------------------
-  Kesalahan               Contoh                  Dampak
-  ----------------------- ----------------------- -----------------------
-  Salah mengetik nama     `print(variabel1)`      Nama tidak dikenali
-                          padahal nama yang       atau nilai yang salah
-                          dibuat `variabel`       digunakan
-
-  Salah huruf besar/kecil `vAriabel` menjadi      Dianggap sebagai nama
-                          `variabel`              berbeda
-
-  Menggunakan spasi       `nilai total`           Tidak valid sebagai
-                                                  satu nama variabel
-
-  Diawali angka           `1nilai`                Tidak valid
-
-  Menggunakan tanda       `nilai-total`           Dibaca sebagai operasi
-  hubung                                          pengurangan
-
-  Lupa titik koma di C++  `int nilai = 12`        Menyebabkan kesalahan
-                                                  sintaks
-  -----------------------------------------------------------------------
-
-**Tips:** pastikan nama variabel saat dibuat sama persis dengan nama
-yang digunakan ketika dipanggil.
-
-------------------------------------------------------------------------
-
-## ✍️ Latihan Mandiri
-
-Cobalah mengerjakan latihan berikut tanpa melihat contoh kode terlebih
-dahulu.
-
-### Latihan 1 --- Membuat Variabel
+### Latihan 01 — Membuat Variabel
 
 Buat tiga variabel dengan nama:
 
--   `nama`
--   `umur`
--   `tinggi_badan`
+- `nama`
+- `umur`
+- `tinggi_badan`
 
-Isi dengan nilai yang sesuai, kemudian tampilkan semuanya.
+Kemudian tampilkan seluruh nilainya.
 
-### Latihan 2 --- Mengenali Nama Variabel
+### Latihan 02 — Identifikasi Variabel
 
-Tentukan mana penulisan yang valid dan jelaskan alasannya.
+Tentukan nama variabel yang valid dan tidak valid.
 
-``` python
+```python
 1nama = "Budi"
 nama_lengkap = "Budi"
 nama-lengkap = "Budi"
 namaLengkap = "Budi"
 ```
 
-### Latihan 3 --- Tiga Bahasa
+### Latihan 03 — Implementasi Tiga Bahasa
 
-Buat variabel `nilai_ujian` dengan nilai `90` menggunakan C++,
-JavaScript, dan Python.
+Buat variabel `nilai_ujian` dengan nilai `90` menggunakan C++, JavaScript, dan Python.
 
-Perhatikan perbedaan cara deklarasi dan penulisan pada setiap bahasa.
+### Latihan 04 — Tantangan
 
-### Latihan 4 --- Tantangan
+Buat variabel `vAriabel_ke_7` dengan nilai `18`, kemudian tampilkan menggunakan Python.
 
-Buat variabel bernama `vAriabel_ke_7` dengan nilai `18`, kemudian
-tampilkan nilainya pada program Python.
+---
 
-------------------------------------------------------------------------
+## 🧭 ROADMAP PEMBELAJARAN
 
-## 🧭 Roadmap Pembelajaran
+Tahapan materi berikutnya:
 
-Setelah memahami variabel, lanjutkan pembelajaran secara bertahap:
+1. **Variabel** — menyimpan dan menggunakan nilai.
+2. **Tipe Data** — integer, float, string, dan Boolean.
+3. **Operator** — aritmatika, perbandingan, dan logika.
+4. **Input & Output** — menerima dan menampilkan data.
+5. **Percabangan** — if, else, dan kondisi.
+6. **Perulangan** — for dan while.
+7. **Fungsi** — membuat fungsi dan mengelola kode.
 
-1.  **Variabel** --- menyimpan dan menggunakan nilai.
-2.  **Tipe Data** --- integer, float, string, dan boolean.
-3.  **Operator** --- aritmatika, perbandingan, dan logika.
-4.  **Input & Output** --- menerima dan menampilkan data.
-5.  **Percabangan** --- `if`, `else`, dan kondisi.
-6.  **Perulangan** --- `for` dan `while`.
-7.  **Fungsi** --- menyusun kode menjadi bagian yang dapat digunakan
-    kembali.
+---
 
-------------------------------------------------------------------------
+## 📁 STRUKTUR REPOSITORY
 
-## 📁 Struktur Repository
-
-``` text
+```text
 Variabel/
-├── Variabel.cpp    # Contoh variabel menggunakan C++
-├── Variabel.js     # Contoh variabel menggunakan JavaScript
-├── Variabel.py     # Contoh variabel menggunakan Python
-├── banner.png      # Banner repository
-└── README.md       # Dokumentasi repository
+│
+├── Variabel.cpp
+├── Variabel.js
+├── Variabel.py
+│
+└── README.md
 ```
 
-------------------------------------------------------------------------
+| File | Keterangan |
+|---|---|
+| `Variabel.cpp` | Implementasi variabel C++ |
+| `Variabel.js` | Implementasi variabel JavaScript |
+| `Variabel.py` | Implementasi variabel Python |
+| `README.md` | Dokumentasi repository |
 
-## 🤝 Kontribusi
+---
 
-Repository ini dapat dikembangkan bersama. Jika menemukan kesalahan atau
-memiliki saran materi, kontribusi sangat dipersilakan.
+## 🤝 KONTRIBUSI
 
-1.  Fork repository ini.
-2.  Buat branch baru untuk perubahan.
-3.  Lakukan perbaikan atau penambahan materi.
-4.  Pastikan perubahan mudah dipahami.
-5.  Kirim Pull Request disertai penjelasan perubahan.
+Kontribusi sangat terbuka untuk mengembangkan materi pembelajaran ini.
 
-Perbaikan kecil seperti koreksi typo, penyempurnaan contoh, dan
-penambahan latihan juga sangat berarti.
+1. Fork repository.
+2. Buat branch baru.
+3. Lakukan perubahan atau perbaikan.
+4. Pastikan kode dapat dipahami.
+5. Ajukan Pull Request.
 
-------------------------------------------------------------------------
+---
 
-## 📄 Lisensi
+## 📄 LISENSI
 
-Materi ini ditujukan untuk keperluan pembelajaran. Silakan gunakan dan
-bagikan dengan tetap mencantumkan sumber repository.
+Materi ini dibuat untuk tujuan pembelajaran. Silakan menggunakan dan membagikan materi dengan tetap mencantumkan sumber repository.
 
-------------------------------------------------------------------------
+---
 
-::: {align="center"}
-**Terus belajar, terus mencoba, dan bangun fondasi pemrograman yang
-kuat.**
+<p align="center">
 
-*Disusun untuk pembelajaran Algoritma Pemrograman.*
-:::
+**🚀 TERUS BELAJAR, TERUS BERKARYA, DAN JADILAH PROGRAMMER YANG LEBIH BAIK.**
+
+*Learn • Practice • Build*
+
+</p>
