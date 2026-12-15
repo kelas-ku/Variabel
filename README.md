@@ -1,4 +1,4 @@
-💻 Algoritma Pemrograman — Variabel
+# 💻 Algoritma Pemrograman — Variabel
 
 <p align="center">
   <img src="banner.png" alt="Banner Variabel" width="100%">
@@ -15,7 +15,7 @@
 
 <p align="center">
   <b>Belajar konsep variabel dalam 3 bahasa pemrograman, dengan satu logika yang sama.</b><br>
-  Satu Konsep &nbsp;•&nbsp; Tiga Cara Penulisan &nbsp;•&nbsp; Satu Tujuan: Memahami Logika
+  Satu Konsep • Tiga Cara Penulisan • Satu Tujuan: Memahami Logika
 </p>
 
 <p align="center">
@@ -32,24 +32,21 @@
 
 📌 Tentang Repositori Ini
 
-Repositori ini membahas konsep dasar yang paling penting dalam pemrograman: **Variabel**.
+Repositori ini membahas konsep dasar yang paling penting dalam pemrograman: *Variabel*.
 
 Banyak orang gagal memahami pemrograman bukan karena logikanya sulit, tetapi karena dasarnya tidak kuat. Variabel adalah dasar tersebut. Hampir semua program, dari yang paling sederhana sampai yang paling kompleks, selalu menggunakan variabel.
 
 Materi ini disusun dalam tiga bahasa pemrograman agar pembaca dapat melihat bahwa:
-- **Logikanya sama**
-- **Tujuannya sama**
-- **Yang berbeda hanyalah cara penulisannya**
+- *Logikanya sama*
+- *Tujuannya sama*
+- *Yang berbeda hanyalah cara penulisannya*
 
 Repositori Ini Cocok Untuk
-
-| Siapa | Manfaat yang Didapat |
-| :--- | :--- |
-| Pelajar Pemula | Memahami dasar pemrograman dari nol, tanpa harus hafal |
-| Mahasiswa Algoritma Pemrograman | Memiliki referensi lengkap untuk tugas dan praktikum |
-| Otodidak | Melihat perbandingan langsung 3 bahasa dalam satu tempat |
-| Pengajar / Mentor | Menjadi bahan ajar yang terstruktur dan mudah dijelaskan |
-
+Siapa	Manfaat yang Didapat
+Pelajar Pemula	Memahami dasar pemrograman dari nol, tanpa harus hafal
+Mahasiswa Algoritma Pemrograman	Memiliki referensi lengkap untuk tugas dan praktikum
+Otodidak	Melihat perbandingan langsung 3 bahasa dalam satu tempat
+Pengajar / Mentor	Menjadi bahan ajar yang terstruktur dan mudah dijelaskan
 Yang Akan Anda Pelajari
 
 - [x] Pengertian variabel secara sederhana dan teknis
@@ -64,7 +61,7 @@ Yang Akan Anda Pelajari
 
 📖 Apa Itu Variabel?
 
-> **Variabel adalah tempat untuk menyimpan nilai di dalam memori komputer, yang dapat dipanggil kembali, diubah, dan digunakan kembali saat dibutuhkan.**
+> *Variabel adalah tempat untuk menyimpan nilai di dalam memori komputer, yang dapat dipanggil kembali, diubah, dan digunakan kembali saat dibutuhkan.*
 
 Analogi Sederhana
 
@@ -78,14 +75,12 @@ Bayangkan sebuah kotak penyimpanan:
 Itulah cara kerja variabel. Nama tidak berubah, tetapi isinya dapat berubah.
 
 Ilustrasi
-
 Nama Variabel  : variabel
 Isi / Nilai    : 12
 Alamat Memori  : [ Disimpan oleh komputer secara otomatis ]
 
 variabel = 12
 variabel = 20  -> Nilai lama 12 diganti menjadi 20
-
 Kenapa Variabel Itu Penting?
 
 Tanpa variabel, program tidak dapat:
@@ -108,8 +103,6 @@ Banyak pemula mencampuradukkan tiga istilah ini. Padahal ketiganya berbeda.
 1. Deklarasi
 
 Menyatakan bahwa sebuah variabel akan dibuat.
-
-```cpp
 // C++
 int variabel;
 // JavaScript
@@ -294,6 +287,254 @@ let vAriabel_ke_7 = 17;
 // Pemanggilan
 console.log("Nilai variabel adalah : " + variabel);
 console.log("Nilai vAriabel adalah : " + vAriabel);
+console.log("Nilai variabel1 adalah : " + variabel1);
+console.log("Nilai variabel_satu adalah : " + variabel_satu);
+console.log("Nilai vAriabel1 adalah : " + vAriabel1);
+console.log("Nilai vAriabel_satu adalah : " + vAriabel_satu);
+console.log("Nilai vAriabel_ke_7 adalah : " + vAriabel_ke_7);
+*Penjelasan Penting:*
+Bagian	Fungsi
+`let`	Untuk membuat variabel yang nilainya dapat diubah
+`const`	Untuk membuat variabel yang nilainya tidak dapat diubah
+`console.log()`	Untuk menampilkan output di console
+`+`	Untuk menggabungkan teks dan nilai variabel
+*Ciri Khas JavaScript:*
+- Tidak perlu menulis tipe data
+- Tidak perlu `#include` dan `main`
+- Menggunakan `let` dan `const`
+- Sangat cocok untuk pemula yang ingin masuk ke dunia web
+
+---
+
+3. Python — `Variabel.py`
+
+Python adalah bahasa yang paling sederhana dan paling mudah dibaca. Cocok untuk pemula.
+
+*Kode Lengkap Sesuai Berkas Asli:*
+Penulisan Variabel
+"""
+A. Aturan-Aturan Penulisan Variabel
+    1. Variabel tidak boleh di awali dengan angka
+     Contoh Yang Salah: 1variabel = 23
+     Contoh Yang Benar: variabel1 = 23
+     
+    2. Variabel tidak boleh ada spasinya
+     Contoh Yang Salah: variabel satu = 22
+     Contoh Yang Benar: variabelsatu = 22
+     
+    3. Variabel tidak boleh di gabungkan dengan simbol,
+     namun hanya ada satu simbol yang diperbolehkan
+     Contoh Yang Salah: variabel-satu = 20
+     Contoh Yang Benar: variabel_satu = 20
+     Hanya diperbolehkan menggunakan tanda _
+"""
+
+Variabel pertama
+variabel = 12
+Variabel ke-dua
+Variabel dengan huruf besar
+vAriabel = 13
+Variabel ke-tiga
+Variabel dengan angka
+variabel1 = 14
+Variabel ke-empat
+Variabel menyambung
+variabel_satu = 15
+Variabel ke-lima
+Variabel dengan angka & huruf besar
+vAriabel1 = 16
+Variabel ke-enam
+Variabel dengan angka & menyambung
+variabel_1 = 17
+Variabel ke-tujuh
+Penulisan variabel gabungan (huruf besar, menyambung, angka)
+
+Pemanggilan variabel pertama
+print("Nilai variabel adalah : ", variabel)
+Pemanggilan variabel ke-dua
+print("Nilai vAriabel adalah : ", vAriabel)
+Pemanggilan variabel ke-tiga
+print("Nilai variabel1 adalah : ", variabel1)
+Pemanggilan variabel ke-empat
+print("Nilai variabel_satu adalah : ", variabel_satu)
+Pemanggilan variabel ke-lima
+print("Nilai vAriabel1 adalah : ", vAriabel1)
+Pemanggilan variabel ke-enam
+print("Nilai variabel_1 adalah : ", variabel_1)
+*Penjelasan:*
+Bagian	Fungsi
+`#`	Untuk menulis komentar satu baris
+`""" ... """`	Untuk menulis komentar banyak baris
+`print()`	Untuk menampilkan output
+`=`	Untuk memberikan nilai ke variabel
+`,` di dalam `print()`	Untuk memisahkan teks dan variabel
+*Ciri Khas Python:*
+- Tanpa tipe data
+- Tanpa titik koma `;`
+- Sangat mudah dibaca, hampir seperti bahasa manusia
+- Sangat cocok untuk Data, AI, dan Otomasi
+
+---
+
+▶️ Cara Menjalankan Program
+
+Pastikan Anda sudah menginstal compiler / interpreter sesuai bahasa yang ingin dijalankan.
+
+C++
+Compile terlebih dahulu
+g++ Variabel.cpp -o Variabel
+
+Jalankan hasil compile
+./Variabel
+JavaScript
+Menggunakan Node.js
+node Variabel.js
+> Jika belum ada http://Node.js, Anda dapat menjalankan kode ini di Console Browser dengan menekan `F12` > `Console`.
+
+Python
+python Variabel.py
+> Di beberapa perangkat, gunakan `python3` jika `python` tidak dikenali:
+> ```bash
+> python3 Variabel.py
+> ```
+
+---
+
+✅ Contoh Output yang Benar
+
+Jika semua kode dijalankan dengan benar, outputnya akan seperti ini:
+Nilai variabel adalah :  12
+Nilai vAriabel adalah :  13
+Nilai variabel1 adalah :  14
+Nilai variabel_satu adalah :  15
+Nilai vAriabel1 adalah :  16
+Nilai variabel_1 adalah :  17
+*Cara Membaca Output:*
+- Baris pertama berarti variabel `variabel` menyimpan nilai `12`
+- Baris kedua berarti variabel `vAriabel` menyimpan nilai `13`
+- Dan seterusnya, setiap nama memanggil nilainya masing-masing
+
+Jika output Anda berbeda, kemungkinan besar ada kesalahan pada nama variabel saat pemanggilan. Periksa kembali huruf besar dan kecilnya.
+
+---
+
+❌ Kesalahan Umum Pemula
+
+Ini adalah kesalahan yang paling sering terjadi. Jika Anda pernah mengalaminya, itu hal yang wajar.
+No	Kesalahan	Contoh Salah	Akibat
+1	Salah ketik nama	`print(variabel1)` ditulis `print(variabel)`	Nilai yang tampil salah
+2	Lupa bedakan huruf besar/kecil	`vAriabel` ditulis `variabel`	Variabel dianggap berbeda
+3	Menggunakan spasi	`variabel satu = 10`	Program error
+4	Diawali angka	`1variabel = 10`	Program error
+5	Menggunakan `-`	`variabel-satu = 10`	Dianggap operasi pengurangan
+6	Lupa titik koma di C++	`int variabel = 10`	Program error di C++
+7	Salah menulis `cout`	`cout << variabel` tanpa `;`	Program error di C++
+*Tips:*
+Selalu periksa nama variabel dua kali: satu kali saat membuat, satu kali saat memanggil. Sebagian besar error pemula berasal dari kesalahan pengetikan nama.
+
+---
+
+📝 Latihan Mandiri
+
+Cobalah kerjakan latihan berikut tanpa melihat jawaban terlebih dahulu.
+
+Latihan 1 - Dasar
+Buatlah 3 variabel dengan nama:
+- `nama`
+- `umur`
+- `tinggi_badan`
+Isi masing-masing dengan data Anda, kemudian tampilkan semuanya.
+
+Latihan 2 - Penamaan
+Manakah penulisan berikut yang benar dan yang salah? Jelaskan alasannya.
+1. `1nama = "Budi"`
+2. `nama_lengkap = "Budi"`
+3. `nama-lengkap = "Budi"`
+4. `namaLengkap = "Budi"`
+
+Latihan 3 - Tiga Bahasa
+Buatlah variabel `nilai_ujian = 90` dalam C++, JavaScript, dan Python.
+Perhatikan perbedaan cara penulisannya.
+
+Latihan 4 - Tantangan
+Buatlah variabel ke-7 dengan nama `vAriabel_ke_7` yang belum didefinisikan nilainya di dalam berkas Python.
+Beri nilai `18`, kemudian tampilkan.
+
+---
+
+🗺️ Roadmap Setelah Materi Ini
+
+Materi variabel adalah langkah pertama. Setelah ini, urutan belajar yang disarankan adalah:
+1. Variabel  <-- Anda di sini
+       ↓
+2. Tipe Data (int, float, string, boolean)
+       ↓
+3. Operator (Aritmatika, Perbandingan, Logika)
+       ↓
+4. Input & Output
+       ↓
+5. Percabangan (if, else)
+       ↓
+6. Perulangan (for, while)
+       ↓
+7. Fungsi
+Jangan melompat ke materi berikutnya sebelum benar-benar memahami variabel. Dasar yang kuat akan membuat materi berikutnya terasa lebih mudah.
+
+---
+
+❓ FAQ - Pertanyaan yang Sering Ditanyakan
+
+*Q: Apakah saya harus menguasai ketiga bahasa sekaligus?*
+A: Tidak. Cukup pahami konsepnya di satu bahasa terlebih dahulu. Setelah konsepnya paham, pindah bahasa hanya soal menyesuaikan cara penulisan.
+
+*Q: Bahasa mana yang paling mudah untuk pemula?*
+A: Python, karena penulisannya paling sederhana dan paling mirip dengan bahasa manusia.
+
+*Q: Bahasa mana yang paling baik untuk melatih ketelitian?*
+A: C++, karena aturannya paling ketat. Jika Anda terbiasa dengan C++, pindah ke bahasa lain akan terasa lebih mudah.
+
+*Q: Kenapa `variabel` dan `vAriabel` dianggap berbeda?*
+A: Karena bahasa pemrograman bersifat case-sensitive. Komputer membedakan huruf besar dan kecil sebagai karakter yang berbeda.
+
+*Q: Apakah nama variabel boleh menggunakan bahasa Indonesia?*
+A: Boleh. Yang terpenting adalah jelas, konsisten, dan mengikuti aturan penulisan.
+
+---
+
+📁 Struktur Repositori
+Algoritma-Pemrograman/
+├── Variabel.cpp        # Implementasi dalam C++
+├── Variabel.js         # Implementasi dalam JavaScript
+├── Variabel.py         # Implementasi dalam Python
+├── banner.png          # Banner untuk README dan Social Preview
+└── README.md           # Dokumentasi yang sedang Anda baca
+---
+
+🤝 Cara Berkontribusi
+
+Repositori ini terbuka untuk siapa pun yang ingin belajar bersama.
+
+1. Fork repositori ini
+2. Buat perbaikan atau tambahan materi
+3. Buat Pull Request dengan penjelasan yang jelas
+4. Perbaikan kecil seperti typo, penambahan contoh, atau perbaikan penjelasan sangat dihargai
+
+Tidak ada kontribusi yang terlalu kecil. Memperbaiki satu kesalahan ketik pun sudah sangat membantu.
+
+---
+
+📄 Lisensi
+
+Materi ini bebas dipelajari, dibagikan, dan digunakan untuk keperluan pembelajaran.
+Jika Anda menggunakan materi ini untuk mengajar, cukup cantumkan sumbernya.
+
+---
+
+<p align="center">
+  <b>Dasar yang kuat membuat proses belajar berikutnya menjadi lebih mudah.</b><br>
+  <sub>Disusun untuk pembelajaran Algoritma Pemrograman — Fokus pada pemahaman, bukan sekadar hafalan.</sub><br><br>
+  <img src="https://img.shields.io/badge/Dibuat_dengan-Ketelitian_dan_Kesabaran-2d2d2d?style=flat-square" alt="Dibuat dengan ketelitian">
+</p>" + vAriabel);
 console.log("Nilai variabel1 adalah : " + variabel1);
 console.log("Nilai variabel_satu adalah : " + variabel_satu);
 console.log("Nilai vAriabel1 adalah : " + vAriabel1);
